@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://ddhm8xr88loxb"]
+
+[ext_resource type="Script" uid="uid://l1gdx37j01wa" path="res://addons/Mournguard-Attachments/Attachment.gd" id="1_588jk"]
+
+[node name="EmptyAttachment" type="BoneAttachment3D" unique_id=1902292868]
+script = ExtResource("1_588jk")
